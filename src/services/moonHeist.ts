@@ -1,4 +1,4 @@
-import { DerivApi, MARKETS } from './useCopilotEngine';
+import { DerivApi, MARKETS } from '../hooks/useCopilotEngine';
 
 /** Moon Heist 1 rules, taken from the XML: DIGITUNDER, 1 tick. */
 export const MOON_HEIST = { entry: { barrier: 9, winChance: 0.9 }, recovery: { barrier: 5, winChance: 0.5 }, recoveryMultiplier: 1.2 };
